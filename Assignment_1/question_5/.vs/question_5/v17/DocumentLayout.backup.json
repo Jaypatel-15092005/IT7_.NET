@@ -1,0 +1,133 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\views\\manufacturers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\views\\manufacturers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\controllers\\manufacturerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\controllers\\manufacturerscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\controllers\\mobileinfoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\controllers\\mobileinfoescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\models\\manufacturer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|e:\\it7sem_50\\.net\\assignment_1\\question_5\\question_5\\models\\mobilestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EB31CB33-E376-42A6-9383-FAF7E1AA5CC6}|question_5\\question_5.csproj|solutionrelative:question_5\\models\\mobilestoredbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Views\\Manufacturers\\Create.cshtml",
+              "RelativeDocumentMoniker": "question_5\\Views\\Manufacturers\\Create.cshtml",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Views\\Manufacturers\\Create.cshtml",
+              "RelativeToolTip": "question_5\\Views\\Manufacturers\\Create.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-06T14:11:36.745Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MobileInfoesController.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Controllers\\MobileInfoesController.cs",
+              "RelativeDocumentMoniker": "question_5\\Controllers\\MobileInfoesController.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Controllers\\MobileInfoesController.cs",
+              "RelativeToolTip": "question_5\\Controllers\\MobileInfoesController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T13:51:35.6Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ManufacturersController.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Controllers\\ManufacturersController.cs",
+              "RelativeDocumentMoniker": "question_5\\Controllers\\ManufacturersController.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Controllers\\ManufacturersController.cs",
+              "RelativeToolTip": "question_5\\Controllers\\ManufacturersController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T13:50:45.364Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Program.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Program.cs",
+              "RelativeDocumentMoniker": "question_5\\Program.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Program.cs",
+              "RelativeToolTip": "question_5\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T13:48:59.465Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Manufacturer.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Models\\Manufacturer.cs",
+              "RelativeDocumentMoniker": "question_5\\Models\\Manufacturer.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Models\\Manufacturer.cs",
+              "RelativeToolTip": "question_5\\Models\\Manufacturer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T13:47:56.165Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\appsettings.json",
+              "RelativeDocumentMoniker": "question_5\\appsettings.json",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\appsettings.json",
+              "RelativeToolTip": "question_5\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-08-06T13:47:06.798Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MobileStoreDbContext.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Models\\MobileStoreDbContext.cs",
+              "RelativeDocumentMoniker": "question_5\\Models\\MobileStoreDbContext.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\question_5\\question_5\\Models\\MobileStoreDbContext.cs",
+              "RelativeToolTip": "question_5\\Models\\MobileStoreDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-06T13:46:51.175Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

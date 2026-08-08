@@ -1,0 +1,12 @@
+Q.1. Create C# Console Application with Following Requirement
+1) Create Generic Interface with at least two functionality.
+2. Implement Generic Interface in at least 3 classes.
+3. Create Generic List which stores data of created classes in one collection.
+4. On traversal of the list, execute methods which are designed in the interface and
+show information to the user.
+Q.2. Create an MVC Core Web Application to perform CRUD operations on a Generic
+Model.
+Q.3. Create an MVC Core Application to perform CRUD operations using Record Type
+which contains at least 10–15 fields.
+Also perform advanced security using View Model as Record Type.
+Q.4. Create a C# application to perform addition, subtraction, multiplication and division of two Generic Matrices.

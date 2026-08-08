@@ -1,0 +1,117 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\views\\notifications\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\views\\notifications\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\views\\notifications\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\views\\notifications\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\controllers\\notificationscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\controllers\\bloodrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\controllers\\bloodrequestscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\views\\bloodrequests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\views\\bloodrequests\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|e:\\it7sem_50\\.net\\assignment_1\\p6\\p6\\views\\bloodrequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CDB75C5F-6B47-46A8-815C-48FA55D261F1}|p6\\p6.csproj|solutionrelative:p6\\views\\bloodrequests\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\Notifications\\Edit.cshtml",
+              "RelativeDocumentMoniker": "p6\\Views\\Notifications\\Edit.cshtml",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\Notifications\\Edit.cshtml",
+              "RelativeToolTip": "p6\\Views\\Notifications\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-09T08:30:29.157Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\Notifications\\Create.cshtml",
+              "RelativeDocumentMoniker": "p6\\Views\\Notifications\\Create.cshtml",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\Notifications\\Create.cshtml",
+              "RelativeToolTip": "p6\\Views\\Notifications\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-09T08:30:11.154Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "NotificationsController.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Controllers\\NotificationsController.cs",
+              "RelativeDocumentMoniker": "p6\\Controllers\\NotificationsController.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Controllers\\NotificationsController.cs",
+              "RelativeToolTip": "p6\\Controllers\\NotificationsController.cs",
+              "ViewState": "AgIAAE4AAAAAAAAAAAAmwF8AAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T08:29:39.47Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\BloodRequests\\Edit.cshtml",
+              "RelativeDocumentMoniker": "p6\\Views\\BloodRequests\\Edit.cshtml",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\BloodRequests\\Edit.cshtml",
+              "RelativeToolTip": "p6\\Views\\BloodRequests\\Edit.cshtml",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAAAgAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-09T08:24:04.773Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\BloodRequests\\Create.cshtml",
+              "RelativeDocumentMoniker": "p6\\Views\\BloodRequests\\Create.cshtml",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Views\\BloodRequests\\Create.cshtml",
+              "RelativeToolTip": "p6\\Views\\BloodRequests\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-08-09T08:23:20.611Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "BloodRequestsController.cs",
+              "DocumentMoniker": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Controllers\\BloodRequestsController.cs",
+              "RelativeDocumentMoniker": "p6\\Controllers\\BloodRequestsController.cs",
+              "ToolTip": "E:\\IT7sem_50\\.Net\\Assignment_1\\p6\\p6\\Controllers\\BloodRequestsController.cs",
+              "RelativeToolTip": "p6\\Controllers\\BloodRequestsController.cs",
+              "ViewState": "AgIAAF0AAAAAAAAAAAAmwGUAAAAmAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-08-09T08:20:15.649Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
