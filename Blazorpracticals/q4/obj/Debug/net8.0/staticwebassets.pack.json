@@ -1,0 +1,45 @@
+{
+  "Files": [
+    {
+      "Id": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q4\\obj\\Debug\\net8.0\\scopedcss\\projectbundle\\q4.bundle.scp.css",
+      "PackagePath": "staticwebassets\\q4.7frrjf9732.bundle.scp.css"
+    },
+    {
+      "Id": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q4\\wwwroot\\app.css",
+      "PackagePath": "staticwebassets\\app.css"
+    },
+    {
+      "Id": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q4\\wwwroot\\bootstrap\\bootstrap.min.css",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css"
+    },
+    {
+      "Id": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q4\\wwwroot\\bootstrap\\bootstrap.min.css.map",
+      "PackagePath": "staticwebassets\\bootstrap\\bootstrap.min.css.map"
+    },
+    {
+      "Id": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q4\\wwwroot\\favicon.png",
+      "PackagePath": "staticwebassets\\favicon.png"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.build.q4.props",
+      "PackagePath": "build\\q4.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildMultiTargeting.q4.props",
+      "PackagePath": "buildMultiTargeting\\q4.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.buildTransitive.q4.props",
+      "PackagePath": "buildTransitive\\q4.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.q4.Microsoft.AspNetCore.StaticWebAssetEndpoints.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssetEndpoints.props"
+    },
+    {
+      "Id": "obj\\Debug\\net8.0\\staticwebassets\\msbuild.q4.Microsoft.AspNetCore.StaticWebAssets.props",
+      "PackagePath": "build\\Microsoft.AspNetCore.StaticWebAssets.props"
+    }
+  ],
+  "ElementsToRemove": []
+}

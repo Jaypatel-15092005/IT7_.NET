@@ -1,0 +1,117 @@
+﻿<h2>Smart EV Registration</h2>
+
+<p>
+    <label>Owner Name:</label>
+    <br />
+    <input @bind="OwnerName" />
+</p>
+
+<p>
+    <label>Vehicle Number:</label>
+    <br />
+    <input @bind="VehicleNumber" />
+</p>
+
+<p>
+    <label>EV Model:</label>
+    <br />
+    <input @bind="EVModel" />
+</p>
+
+<p>
+    <label>Battery Capacity (kWh):</label>
+    <br />
+    <input type="number" @bind="BatteryCapacity" />
+</p>
+
+<p>
+    <label>Charging Station:</label>
+    <br />
+    <input @bind="ChargingStation" />
+</p>
+
+<p>
+    <label>Charging Status:</label>
+    <br />
+    <select @bind="ChargingStatus">
+        <option value="">Select Status</option>
+        <option value="Charging">Charging</option>
+        <option value="Not Charging">Not Charging</option>
+        <option value="Fully Charged">Fully Charged</option>
+    </select>
+</p>
+
+<button type="button" @onclick="SubmitEV">
+    Submit
+</button>
+
+@if (!string.IsNullOrEmpty(Message))
+{
+    <p>@Message</p>
+}
+
+@code {
+
+    [Parameter]
+    public EventCallback<EVData> OnEVSubmitted { get; set; }
+
+    private string OwnerName { get; set; } = "";
+    private string VehicleNumber { get; set; } = "";
+    private string EVModel { get; set; } = "";
+    private decimal BatteryCapacity { get; set; }
+    private string ChargingStation { get; set; } = "";
+    private string ChargingStatus { get; set; } = "";
+
+    private string Message { get; set; } = "";
+
+    private async Task SubmitEV()
+    {
+        if (string.IsNullOrWhiteSpace(OwnerName) ||
+            string.IsNullOrWhiteSpace(VehicleNumber) ||
+            string.IsNullOrWhiteSpace(EVModel) ||
+            BatteryCapacity <= 0 ||
+            string.IsNullOrWhiteSpace(ChargingStation) ||
+            string.IsNullOrWhiteSpace(ChargingStatus))
+        {
+            Message = "Please fill all fields.";
+            return;
+        }
+
+        var evData = new EVData
+        {
+            OwnerName = OwnerName,
+            VehicleNumber = VehicleNumber,
+            EVModel = EVModel,
+            BatteryCapacity = BatteryCapacity,
+            ChargingStation = ChargingStation,
+            ChargingStatus = ChargingStatus
+        };
+
+        await OnEVSubmitted.InvokeAsync(evData);
+
+        Message = "EV information submitted successfully.";
+
+        // Clear form
+        OwnerName = "";
+        VehicleNumber = "";
+        EVModel = "";
+        BatteryCapacity = 0;
+        ChargingStation = "";
+        ChargingStatus = "";
+    }
+
+    public class EVData
+    {
+        public string OwnerName { get; set; } = "";
+
+        public string VehicleNumber { get; set; } = "";
+
+        public string EVModel { get; set; } = "";
+
+        public decimal BatteryCapacity { get; set; }
+
+        public string ChargingStation { get; set; } = "";
+
+        public string ChargingStatus { get; set; } = "";
+    }
+}

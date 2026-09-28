@@ -1,0 +1,59 @@
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\appsettings.Development.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\appsettings.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.staticwebassets.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.exe
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.deps.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.runtimeconfig.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.dll
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.pdb
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.GeneratedMSBuildEditorConfig.editorconfig
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.AssemblyInfoInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.AssemblyInfo.cs
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.csproj.CoreCompileInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.MvcApplicationPartsAssemblyInfo.cache
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\scopedcss\bundle\bookminimalapi.styles.css
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.build.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.development.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.bookminimalapi.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.bookminimalapi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.build.bookminimalapi.props
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.bookminimalapi.props
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.bookminimalapi.props
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.pack.json
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.dll
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\refint\bookminimalapi.dll
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.pdb
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.genruntimeconfig.cache
+E:\Blazorpracticals\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\ref\bookminimalapi.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\appsettings.Development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\appsettings.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.staticwebassets.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.exe
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.deps.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.runtimeconfig.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\bin\Debug\net8.0\bookminimalapi.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.GeneratedMSBuildEditorConfig.editorconfig
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.AssemblyInfoInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.AssemblyInfo.cs
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.csproj.CoreCompileInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.MvcApplicationPartsAssemblyInfo.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.sourcelink.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\scopedcss\bundle\bookminimalapi.styles.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.build.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.bookminimalapi.Microsoft.AspNetCore.StaticWebAssets.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.bookminimalapi.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.build.bookminimalapi.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.bookminimalapi.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.bookminimalapi.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.pack.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\refint\bookminimalapi.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\bookminimalapi.genruntimeconfig.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q7\bookminimalapi\obj\Debug\net8.0\ref\bookminimalapi.dll

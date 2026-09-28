@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "SmartBloodAPI\\SmartBloodAPI.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "BloodBlazor\\BloodBlazor.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

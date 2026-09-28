@@ -1,0 +1,3 @@
+﻿<Project>
+  <Import Project="..\build\q4.props" />
+</Project>

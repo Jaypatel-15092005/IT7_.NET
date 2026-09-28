@@ -1,0 +1,63 @@
+﻿<h3>Cars - Component Without Parameters</h3>
+
+@if (cars.Count == 0)
+{
+    <p>No cars available.</p>
+}
+else
+{
+    <table class="table">
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Brand</th>
+                <th>Model</th>
+                <th>Year</th>
+                <th>Price</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var car in cars)
+            {
+                <tr>
+                    <td>@car.Id</td>
+                    <td>@car.Brand</td>
+                    <td>@car.Model</td>
+                    <td>@car.Year</td>
+                    <td>₹@car.Price</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private List<q2.Models.Car> cars = new()
+    {
+        new q2.Models.CarS
+        {
+            Id = 1,
+            Brand = "Toyota",
+            Model = "Fortuner",
+            Year = 2024,
+            Price = 3500000
+        },
+        new q2.Models.Car
+        {
+            Id = 2,
+            Brand = "Hyundai",
+            Model = "Creta",
+            Year = 2024,
+            Price = 1800000
+        },
+        new q2.Models.Car
+        {
+            Id = 3,
+            Brand = "Tata",
+            Model = "Nexon",
+            Year = 2023,
+            Price = 1200000
+        }
+    };
+}

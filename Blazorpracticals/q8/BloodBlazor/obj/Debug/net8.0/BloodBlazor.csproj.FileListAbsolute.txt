@@ -1,0 +1,96 @@
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.Development.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.runtime.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.exe
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.deps.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.runtimeconfig.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.dll
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.pdb
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.GeneratedMSBuildEditorConfig.editorconfig
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfoInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfo.cs
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.csproj.CoreCompileInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.MvcApplicationPartsAssemblyInfo.cache
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\bundle\BloodBlazor.styles.css
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\projectbundle\BloodBlazor.bundle.scp.css
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.development.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.BloodBlazor.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.BloodBlazor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.build.BloodBlazor.props
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BloodBlazor.props
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BloodBlazor.props
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.pack.json
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.dll
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\refint\BloodBlazor.dll
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.pdb
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.genruntimeconfig.cache
+E:\Blazorpracticals\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\ref\BloodBlazor.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.Development.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.runtime.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.endpoints.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.exe
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.deps.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.runtimeconfig.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.pdb
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.GeneratedMSBuildEditorConfig.editorconfig
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfoInputs.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfo.cs
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.csproj.CoreCompileInputs.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.MvcApplicationPartsAssemblyInfo.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.sourcelink.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\bundle\BloodBlazor.styles.css
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\projectbundle\BloodBlazor.bundle.scp.css
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.development.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\refint\BloodBlazor.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.pdb
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.genruntimeconfig.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\ref\BloodBlazor.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.Development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\appsettings.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.runtime.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.staticwebassets.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.exe
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.deps.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.runtimeconfig.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\bin\Debug\net8.0\BloodBlazor.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.GeneratedMSBuildEditorConfig.editorconfig
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfoInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.AssemblyInfo.cs
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.csproj.CoreCompileInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.MvcApplicationPartsAssemblyInfo.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.sourcelink.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\bundle\BloodBlazor.styles.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\scopedcss\projectbundle\BloodBlazor.bundle.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.BloodBlazor.Microsoft.AspNetCore.StaticWebAssets.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.BloodBlazor.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.build.BloodBlazor.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.BloodBlazor.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.BloodBlazor.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.pack.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\refint\BloodBlazor.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\BloodBlazor.genruntimeconfig.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\BloodBlazor\obj\Debug\net8.0\ref\BloodBlazor.dll

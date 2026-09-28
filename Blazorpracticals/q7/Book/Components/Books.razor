@@ -1,0 +1,206 @@
+﻿@page "/books"
+@rendermode InteractiveServer
+
+@using Book.Models
+@inject IHttpClientFactory ClientFactory
+
+<h3>Book Information</h3>
+
+<div class="mb-3">
+
+    <label>Book Title</label>
+    <input class="form-control"
+           @bind="book.Title" />
+
+    <br />
+
+    <label>Author</label>
+    <input class="form-control"
+           @bind="book.Author" />
+
+    <br />
+
+    <label>Price</label>
+    <input class="form-control"
+           type="number"
+           @bind="book.Price" />
+
+    <br />
+
+    @if (editMode)
+    {
+        <button class="btn btn-warning"
+                @onclick="UpdateBook">
+            Update Book
+        </button>
+
+        <button class="btn btn-secondary ms-2"
+                @onclick="ClearForm">
+            Cancel
+        </button>
+    }
+    else
+    {
+        <button class="btn btn-primary"
+                @onclick="AddBook">
+            Add Book
+        </button>
+    }
+
+</div>
+
+<hr />
+
+<h4>Book List</h4>
+
+@if (books == null)
+{
+    <p>Loading...</p>
+}
+else if (books.Count == 0)
+{
+    <p>No books found.</p>
+}
+else
+{
+    <table class="table table-bordered">
+
+        <thead>
+            <tr>
+                <th>Id</th>
+                <th>Title</th>
+                <th>Author</th>
+                <th>Price</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in books)
+            {
+                <tr>
+
+                    <td>@item.Id</td>
+
+                    <td>@item.Title</td>
+
+                    <td>@item.Author</td>
+
+                    <td>₹ @item.Price</td>
+
+                    <td>
+
+                        <button class="btn btn-warning btn-sm"
+                                @onclick="() => EditBook(item)">
+                            Edit
+                        </button>
+
+                        <button class="btn btn-danger btn-sm ms-2"
+                                @onclick="() => DeleteBook(item.Id)">
+                            Delete
+                        </button>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+}
+
+
+@code {
+
+    private List<Book>? books;
+
+    private Book book = new Book();
+
+    private bool editMode = false;
+
+
+    private HttpClient Http =>
+        ClientFactory.CreateClient("BookApi");
+
+
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadBooks();
+    }
+
+
+    // GET
+    private async Task LoadBooks()
+    {
+        books = await Http.GetFromJsonAsync<List<Book>>(
+            "api/books"
+        );
+    }
+
+
+    // POST
+    private async Task AddBook()
+    {
+        await Http.PostAsJsonAsync(
+            "api/books",
+            book
+        );
+
+        book = new Book();
+
+        await LoadBooks();
+    }
+
+
+    // Select book for editing
+    private void EditBook(Book selectedBook)
+    {
+        book = new Book
+            {
+                Id = selectedBook.Id,
+                Title = selectedBook.Title,
+                Author = selectedBook.Author,
+                Price = selectedBook.Price
+            };
+
+        editMode = true;
+    }
+
+
+    // PUT
+    private async Task UpdateBook()
+    {
+        await Http.PutAsJsonAsync(
+            $"api/books/{book.Id}",
+            book
+        );
+
+        book = new Book();
+
+        editMode = false;
+
+        await LoadBooks();
+    }
+
+
+    // DELETE
+    private async Task DeleteBook(int id)
+    {
+        await Http.DeleteAsync(
+            $"api/books/{id}"
+        );
+
+        await LoadBooks();
+    }
+
+
+    // Clear form
+    private void ClearForm()
+    {
+        book = new Book();
+
+        editMode = false;
+    }
+}

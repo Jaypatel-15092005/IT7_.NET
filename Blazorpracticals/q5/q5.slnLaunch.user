@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "q5\\q5.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "simpleintrestmvc\\simpleintrestmvc.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

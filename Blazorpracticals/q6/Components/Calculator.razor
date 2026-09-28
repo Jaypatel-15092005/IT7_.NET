@@ -1,0 +1,118 @@
+﻿@page "/calculator"
+@rendermode InteractiveServer
+<h3>Simple Interest Calculator</h3>
+
+<div>
+    <div>
+
+        <div>
+            <label>Principal Amount ($):</label>
+            <input type="number" @bind="principalAmount"
+                   min="0" />
+        </div>
+
+        <div>
+            <label>Rate of Interest (%):</label>
+            <input type="number"
+                   class="form-control"
+                   @bind="rateOfInterest"
+                   min="0"
+                   step="0.1" />
+        </div>
+
+        <div>
+            <label>Number of Years:</label>
+            <input type="number"
+                   class="form-control"
+                   @bind="noOfYears"
+                   min="0"
+                   step="1" />
+        </div>
+
+    </div>
+
+    <div role="alert">
+        Current Calculated Interest:
+        @CalculateInterest().ToString("C2")
+    </div>
+
+    <button class="btn btn-primary" @onclick="AddRecord">
+        Add Record to Generic List
+    </button>
+</div>
+
+<h4>Saved Records List (@recordsList.Count)</h4>
+
+@if (recordsList.Count == 0)
+{
+    <p>No records found..</p>
+}
+else
+{
+    <table>
+        <thead>
+            <tr>
+
+                <th>Principal Amount</th>
+                <th>Rate of Interest (%)</th>
+                <th>Years</th>
+                <th>Calculated Interest</th>
+                <th>Total Amount</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @for (int i = 0; i < recordsList.Count; i++)
+            {
+                var record = recordsList[i];
+
+                <tr>
+                    <td>@(i + 1)</td>
+                    <td>@record.PrincipalAmount.ToString("C2")</td>
+                    <td>@record.RateOfInterest%</td>
+                    <td>@record.NoOfYears</td>
+                    <td>@record.InterestAmount.ToString("C2")</td>
+                    <td>@record.TotalAmount.ToString("C2")</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code {
+    private double principalAmount = 5000;
+    private double rateOfInterest = 8.5;
+    private double noOfYears = 4;
+
+    private List<InterestRecord> recordsList = new();
+
+    private double CalculateInterest()
+    {
+        return (principalAmount * rateOfInterest * noOfYears) / 100;
+    }
+
+    private void AddRecord()
+    {
+        double interest = CalculateInterest();
+
+        InterestRecord record = new InterestRecord
+        {
+            PrincipalAmount = principalAmount,
+            RateOfInterest = rateOfInterest,
+            NoOfYears = noOfYears,
+            InterestAmount = interest
+        };
+
+        recordsList.Add(record);
+    }
+
+    public class InterestRecord
+    {
+        public double PrincipalAmount { get; set; }
+        public double RateOfInterest { get; set; }
+        public double NoOfYears { get; set; }
+        public double InterestAmount { get; set; }
+
+        public double TotalAmount => PrincipalAmount + InterestAmount;
+    }
+}

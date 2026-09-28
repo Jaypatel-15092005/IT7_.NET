@@ -1,0 +1,438 @@
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.Development.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.staticwebassets.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.exe
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.deps.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.runtimeconfig.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.pdb
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Core.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Identity.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Humanizer.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.ClientModel.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.CodeDom.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Memory.Data.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.AssemblyReference.cache
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfoInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfo.cs
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.CoreCompileInputs.cache
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cs
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\scopedcss\bundle\SmartBloodAPI.styles.css
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.development.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.SmartBloodAPI.Microsoft.AspNetCore.StaticWebAssets.props
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.SmartBloodAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.SmartBloodAPI.props
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SmartBloodAPI.props
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SmartBloodAPI.props
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.pack.json
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBlo.32C82143.Up2Date
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\refint\SmartBloodAPI.dll
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.pdb
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.genruntimeconfig.cache
+E:\Blazorpracticals\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\ref\SmartBloodAPI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.Development.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.staticwebassets.endpoints.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.exe
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.deps.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.runtimeconfig.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.pdb
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Core.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Identity.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Humanizer.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.ClientModel.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.CodeDom.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Drawing.Common.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Memory.Data.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Runtime.Caching.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Permissions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Windows.Extensions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.AssemblyReference.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.GeneratedMSBuildEditorConfig.editorconfig
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfoInputs.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfo.cs
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.CoreCompileInputs.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cs
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.sourcelink.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\scopedcss\bundle\SmartBloodAPI.styles.css
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.development.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBlo.32C82143.Up2Date
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\refint\SmartBloodAPI.dll
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.pdb
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.genruntimeconfig.cache
+F:\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\ref\SmartBloodAPI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.Development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\appsettings.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.staticwebassets.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.exe
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.deps.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.runtimeconfig.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\SmartBloodAPI.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Core.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Azure.Identity.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Humanizer.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.CSharp.Workspaces.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.CodeAnalysis.Workspaces.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Data.SqlClient.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Abstractions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Design.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.Relational.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.EntityFrameworkCore.SqlServer.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Caching.Memory.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyInjection.Abstractions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.DependencyModel.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Logging.Abstractions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Extensions.Options.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Identity.Client.Extensions.Msal.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Abstractions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.JsonWebTokens.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Logging.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Protocols.OpenIdConnect.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.IdentityModel.Tokens.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.OpenApi.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.SqlServer.Server.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Microsoft.Win32.SystemEvents.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Mono.TextTemplating.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.ClientModel.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.CodeDom.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.AttributedModel.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Convention.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Hosting.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.Runtime.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Composition.TypedParts.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Configuration.ConfigurationManager.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Drawing.Common.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.IdentityModel.Tokens.Jwt.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Memory.Data.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Runtime.Caching.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Cryptography.ProtectedData.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Security.Permissions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\System.Windows.Extensions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.CSharp.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\cs\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\de\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\es\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\fr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\it\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ja\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ko\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pl\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\pt-BR\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\ru\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\tr\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hans\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\zh-Hant\Microsoft.CodeAnalysis.Workspaces.resources.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Data.SqlClient.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm\native\Microsoft.Data.SqlClient.SNI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\Microsoft.Win32.SystemEvents.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\unix\lib\net6.0\System.Drawing.Common.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Drawing.Common.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Runtime.Caching.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Security.Cryptography.ProtectedData.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\bin\Debug\net8.0\runtimes\win\lib\net6.0\System.Windows.Extensions.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.AssemblyReference.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.GeneratedMSBuildEditorConfig.editorconfig
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfoInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.AssemblyInfo.cs
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.csproj.CoreCompileInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cs
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.MvcApplicationPartsAssemblyInfo.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.sourcelink.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\scopedcss\bundle\SmartBloodAPI.styles.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.SmartBloodAPI.Microsoft.AspNetCore.StaticWebAssets.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.SmartBloodAPI.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.build.SmartBloodAPI.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.SmartBloodAPI.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.SmartBloodAPI.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.pack.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBlo.32C82143.Up2Date
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\refint\SmartBloodAPI.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\SmartBloodAPI.genruntimeconfig.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q8\SmartBloodAPI\obj\Debug\net8.0\ref\SmartBloodAPI.dll

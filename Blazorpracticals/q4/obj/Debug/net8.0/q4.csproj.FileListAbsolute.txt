@@ -1,0 +1,63 @@
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\appsettings.Development.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\appsettings.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.staticwebassets.runtime.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.staticwebassets.endpoints.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.exe
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.deps.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.runtimeconfig.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.dll
+F:\IT7sem_50\.Net\Blazorpracticals\q4\bin\Debug\net8.0\q4.pdb
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.GeneratedMSBuildEditorConfig.editorconfig
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.AssemblyInfoInputs.cache
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.AssemblyInfo.cs
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.csproj.CoreCompileInputs.cache
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.MvcApplicationPartsAssemblyInfo.cache
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.sourcelink.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\bundle\q4.styles.css
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\projectbundle\q4.bundle.scp.css
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.build.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.build.json.cache
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.development.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.dll
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\refint\q4.dll
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.pdb
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\q4.genruntimeconfig.cache
+F:\IT7sem_50\.Net\Blazorpracticals\q4\obj\Debug\net8.0\ref\q4.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\appsettings.Development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\appsettings.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.staticwebassets.runtime.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.staticwebassets.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.exe
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.deps.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.runtimeconfig.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\bin\Debug\net8.0\q4.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.GeneratedMSBuildEditorConfig.editorconfig
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.AssemblyInfoInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.AssemblyInfo.cs
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.csproj.CoreCompileInputs.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.MvcApplicationPartsAssemblyInfo.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.sourcelink.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\bundle\q4.styles.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\scopedcss\projectbundle\q4.bundle.scp.css
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.build.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.development.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.build.endpoints.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets\msbuild.q4.Microsoft.AspNetCore.StaticWebAssets.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets\msbuild.q4.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets\msbuild.build.q4.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets\msbuild.buildMultiTargeting.q4.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets\msbuild.buildTransitive.q4.props
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.pack.json
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\staticwebassets.upToDateCheck.txt
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\refint\q4.dll
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.pdb
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\q4.genruntimeconfig.cache
+E:\IT7sem_50 (1)\IT7sem_50\.Net\Assignment_2\Blazorpracticals\q4\obj\Debug\net8.0\ref\q4.dll

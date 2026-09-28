@@ -1,0 +1,12 @@
+{
+  "Version": 1,
+  "Hash": "5XJ/ElLBNEieXwugSFZ/wRoX+RAV1Ssy85x3FpQIXkY=",
+  "Source": "SmartBloodAPI",
+  "BasePath": "_content/SmartBloodAPI",
+  "Mode": "Default",
+  "ManifestType": "Build",
+  "ReferencedProjectsConfiguration": [],
+  "DiscoveryPatterns": [],
+  "Assets": [],
+  "Endpoints": []
+}

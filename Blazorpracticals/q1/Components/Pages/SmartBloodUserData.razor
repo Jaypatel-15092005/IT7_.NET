@@ -1,0 +1,172 @@
+﻿@page "/user/data"
+@rendermode InteractiveServer
+
+<h1>SmartBlood - Blood Donor Registration</h1>
+
+<h3>Enter Your Details</h3>
+
+<label>Name:</label>
+<input @bind="name" />
+
+<br />
+<br />
+
+<label>Age:</label>
+<input type="number" @bind="age" />
+
+<br />
+<br />
+
+<label>Blood Group:</label>
+<select @bind="bloodGroup">
+    <option value="">Select Blood Group</option>
+    <option value="A+">A+</option>
+    <option value="A-">A-</option>
+    <option value="B+">B+</option>
+    <option value="B-">B-</option>
+    <option value="AB+">AB+</option>
+    <option value="AB-">AB-</option>
+    <option value="O+">O+</option>
+    <option value="O-">O-</option>
+</select>
+
+<br />
+<br />
+
+<label>Gender:</label>
+<select @bind="gender">
+    <option value="">Select Gender</option>
+    <option value="Male">Male</option>
+    <option value="Female">Female</option>
+    <option value="Other">Other</option>
+</select>
+
+<br />
+<br />
+
+<label>Mobile Number:</label>
+<input @bind="mobile" />
+
+<br />
+<br />
+
+<label>City:</label>
+<input @bind="city" />
+
+<br />
+<br />
+
+<label>Available for Blood Donation:</label>
+<select @bind="available">
+    <option value="">Select</option>
+    <option value="Yes">Yes</option>
+    <option value="No">No</option>
+</select>
+
+<br />
+<br />
+
+<button @onclick="RegisterUser">Register</button>
+
+@if (!string.IsNullOrEmpty(message))
+{
+    <p>@message</p>
+}
+
+@if (donors.Count > 0)
+{
+    <h3>Donor Records</h3>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Name</th>
+                <th>Age</th>
+                <th>Blood Group</th>
+                <th>Gender</th>
+                <th>Mobile</th>
+                <th>City</th>
+                <th>Available</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var donor in donors)
+            {
+                <tr>
+                    <td>@donor.Name</td>
+                    <td>@donor.Age</td>
+                    <td>@donor.BloodGroup</td>
+                    <td>@donor.Gender</td>
+                    <td>@donor.Mobile</td>
+                    <td>@donor.City</td>
+                    <td>@donor.Available</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+@code
+{
+    private string name = "";
+    private int age;
+    private string bloodGroup = "";
+    private string gender = "";
+    private string mobile = "";
+    private string city = "";
+    private string available = "";
+
+    private string message = "";
+
+    private List<Donor> donors = new();
+
+    private void RegisterUser()
+    {
+        if (string.IsNullOrWhiteSpace(name) ||
+            age <= 0 ||
+            string.IsNullOrWhiteSpace(bloodGroup) ||
+            string.IsNullOrWhiteSpace(gender) ||
+            string.IsNullOrWhiteSpace(mobile) ||
+            string.IsNullOrWhiteSpace(city) ||
+            string.IsNullOrWhiteSpace(available))
+        {
+            message = "Please fill all details.";
+            return;
+        }
+
+        Donor donor = new Donor
+        {
+            Name = name,
+            Age = age,
+            BloodGroup = bloodGroup,
+            Gender = gender,
+            Mobile = mobile,
+            City = city,
+            Available = available
+        };
+
+        donors.Add(donor);
+
+        message = "Donor registered successfully!";
+
+        name = "";
+        age = 0;
+        bloodGroup = "";
+        gender = "";
+        mobile = "";
+        city = "";
+        available = "";
+    }
+
+    public class Donor
+    {
+        public string Name { get; set; } = "";
+        public int Age { get; set; }
+        public string BloodGroup { get; set; } = "";
+        public string Gender { get; set; } = "";
+        public string Mobile { get; set; } = "";
+        public string City { get; set; } = "";
+        public string Available { get; set; } = "";
+    }
+}

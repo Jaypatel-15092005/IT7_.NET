@@ -1,0 +1,6 @@
+@q5_HostAddress = http://localhost:5087
+
+GET {{q5_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,59 @@
+﻿@page "/cars"
+
+@using q2.Models
+
+<h1>Car Management</h1>
+
+<p>
+    This page demonstrates components with and without parameters.
+</p>
+
+<hr />
+
+<CarList />
+
+<hr />
+
+<CarTable Cars="cars" />
+
+@code {
+
+    private List<Car> cars = new()
+    {
+        new Car
+        {
+            Id = 101,
+            Brand = "Mahindra",
+            Model = "XUV700",
+            Year = 2024,
+            Price = 2400000
+        },
+
+        new Car
+        {
+            Id = 102,
+            Brand = "Maruti",
+            Model = "Swift",
+            Year = 2024,
+            Price = 900000
+        },
+
+        new Car
+        {
+            Id = 103,
+            Brand = "Honda",
+            Model = "City",
+            Year = 2023,
+            Price = 1500000
+        },
+
+        new Car
+        {
+            Id = 104,
+            Brand = "Kia",
+            Model = "Seltos",
+            Year = 2024,
+            Price = 1900000
+        }
+    };
+}

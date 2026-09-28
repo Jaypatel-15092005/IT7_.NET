@@ -1,0 +1,54 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{050D1D6A-5F8E-4A99-843B-EEFE71DF0C76}|q3.csproj|e:\\it7sem_50 (1)\\it7sem_50\\.net\\assignment_2\\blazorpracticals\\q3\\components\\blooddonationdashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{050D1D6A-5F8E-4A99-843B-EEFE71DF0C76}|q3.csproj|solutionrelative:components\\blooddonationdashboard.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{050D1D6A-5F8E-4A99-843B-EEFE71DF0C76}|q3.csproj|e:\\it7sem_50 (1)\\it7sem_50\\.net\\assignment_2\\blazorpracticals\\q3\\components\\bloodrequest.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{050D1D6A-5F8E-4A99-843B-EEFE71DF0C76}|q3.csproj|solutionrelative:components\\bloodrequest.razor||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "BloodRequest.razor",
+              "DocumentMoniker": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q3\\Components\\BloodRequest.razor",
+              "RelativeDocumentMoniker": "Components\\BloodRequest.razor",
+              "ToolTip": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q3\\Components\\BloodRequest.razor",
+              "RelativeToolTip": "Components\\BloodRequest.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-18T00:10:35.918Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "BloodDonationDashboard.razor",
+              "DocumentMoniker": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q3\\Components\\BloodDonationDashboard.razor",
+              "RelativeDocumentMoniker": "Components\\BloodDonationDashboard.razor",
+              "ToolTip": "E:\\IT7sem_50 (1)\\IT7sem_50\\.Net\\Assignment_2\\Blazorpracticals\\q3\\Components\\BloodDonationDashboard.razor",
+              "RelativeToolTip": "Components\\BloodDonationDashboard.razor",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-09-18T00:10:12.791Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

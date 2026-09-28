@@ -1,0 +1,77 @@
+﻿@page "/dashboard"
+@rendermode InteractiveServer
+<h1>Smart Blood Donation System</h1>
+
+<p>Manage blood donors, blood requests, and blood availability.</p>
+
+<hr />
+
+<h2>Blood Availability</h2>
+
+<table border="1">
+    <thead>
+        <tr>
+            <th>Blood Group</th>
+            <th>Available Units</th>
+            <th>Status</th>
+        </tr>
+    </thead>
+
+    <tbody>
+        @foreach (var blood in BloodGroups)
+        {
+            <tr>
+                <td>@blood.Group</td>
+                <td>@blood.Units</td>
+                <td>@GetStatus(blood.Units)</td>
+            </tr>
+        }
+    </tbody>
+</table>
+
+<hr />
+
+<h2>System Summary</h2>
+
+<p>Total Donors: @TotalDonors</p>
+<p>Pending Requests: @PendingRequests</p>
+<p>Total Blood Units: @TotalUnits</p>
+
+<hr />
+
+<h2>Blood Request</h2>
+
+<BloodRequest />
+
+@code {
+    private List<BloodStock> BloodGroups =
+    [
+        new("A+", 25),
+        new("A-", 8),
+        new("B+", 18),
+        new("B-", 5),
+        new("AB+", 12),
+        new("AB-", 3),
+        new("O+", 30),
+        new("O-", 6)
+    ];
+
+    private int TotalDonors = 245;
+    private int PendingRequests = 12;
+
+    private int TotalUnits =>
+        BloodGroups.Sum(x => x.Units);
+
+    private string GetStatus(int units)
+    {
+        if (units <= 5)
+            return "Critical";
+
+        if (units <= 10)
+            return "Low";
+
+        return "Available";
+    }
+
+    private record BloodStock(string Group, int Units);
+}

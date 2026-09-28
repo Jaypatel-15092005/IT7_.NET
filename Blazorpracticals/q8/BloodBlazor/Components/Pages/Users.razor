@@ -1,0 +1,266 @@
+﻿@page "/users"
+@rendermode InteractiveServer
+
+@using BloodBlazor.Models
+@inject IHttpClientFactory ClientFactory
+
+<h3>User Management</h3>
+
+<hr />
+
+<div class="card p-3 mb-4">
+
+    <h5>@(editMode ? "Edit User" : "Add User")</h5>
+
+    <div class="row">
+
+        <div class="col-md-6 mb-3">
+            <label>First Name</label>
+            <input class="form-control"
+                   @bind="user.FirstName" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Last Name</label>
+            <input class="form-control"
+                   @bind="user.LastName" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Email</label>
+            <input class="form-control"
+                   @bind="user.Email" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Phone</label>
+            <input class="form-control"
+                   @bind="user.Phone" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Role ID</label>
+            <input class="form-control"
+                   type="number"
+                   @bind="user.RoleId" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Gender</label>
+            <select class="form-control"
+                    @bind="user.Gender">
+
+                <option value="">Select Gender</option>
+                <option value="Male">Male</option>
+                <option value="Female">Female</option>
+                <option value="Other">Other</option>
+
+            </select>
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>Address</label>
+            <input class="form-control"
+                   @bind="user.Address" />
+        </div>
+
+        <div class="col-md-6 mb-3">
+            <label>City ID</label>
+            <input class="form-control"
+                   type="number"
+                   @bind="user.CityId" />
+        </div>
+
+    </div>
+
+    @if (editMode)
+    {
+        <div>
+            <button class="btn btn-warning"
+                    @onclick="UpdateUser">
+                Update User
+            </button>
+
+            <button class="btn btn-secondary ms-2"
+                    @onclick="ClearForm">
+                Cancel
+            </button>
+        </div>
+    }
+    else
+    {
+        <button class="btn btn-primary"
+                @onclick="AddUser">
+            Add User
+        </button>
+    }
+
+</div>
+
+
+<h4>User List</h4>
+
+@if (users == null)
+{
+    <p>Loading...</p>
+}
+else if (users.Count == 0)
+{
+    <p>No users found.</p>
+}
+else
+{
+    <table class="table table-bordered table-striped">
+
+        <thead>
+            <tr>
+                <th>ID</th>
+                <th>Name</th>
+                <th>Email</th>
+                <th>Phone</th>
+                <th>Role ID</th>
+                <th>Action</th>
+            </tr>
+        </thead>
+
+        <tbody>
+
+            @foreach (var item in users)
+            {
+                <tr>
+
+                    <td>@item.UserId</td>
+
+                    <td>
+                        @item.FirstName @item.LastName
+                    </td>
+
+                    <td>@item.Email</td>
+
+                    <td>@item.Phone</td>
+
+                    <td>@item.RoleId</td>
+
+                    <td>
+
+                        <button class="btn btn-warning btn-sm"
+                                @onclick="() => EditUser(item)">
+                            Edit
+                        </button>
+
+                        <button class="btn btn-danger btn-sm ms-2"
+                                @onclick="() => DeleteUser(item.UserId)">
+                            Delete
+                        </button>
+
+                    </td>
+
+                </tr>
+            }
+
+        </tbody>
+
+    </table>
+}
+
+
+@code {
+
+    private List<User>? users;
+
+    private User user = new User();
+
+    private bool editMode = false;
+
+
+    private HttpClient Http =>
+        ClientFactory.CreateClient("SmartBloodAPI");
+
+
+    // Load users when page opens
+    protected override async Task OnInitializedAsync()
+    {
+        await LoadUsers();
+    }
+
+
+    // GET
+    private async Task LoadUsers()
+    {
+        users = await Http.GetFromJsonAsync<List<User>>(
+            "api/Users"
+        );
+    }
+
+
+    // POST
+    private async Task AddUser()
+    {
+        await Http.PostAsJsonAsync(
+            "api/Users",
+            user
+        );
+
+        user = new User();
+
+        await LoadUsers();
+    }
+
+
+    // Select user for editing
+    private void EditUser(User selectedUser)
+    {
+        user = new User
+            {
+                UserId = selectedUser.UserId,
+                RoleId = selectedUser.RoleId,
+                FirstName = selectedUser.FirstName,
+                LastName = selectedUser.LastName,
+                Email = selectedUser.Email,
+                Phone = selectedUser.Phone,
+                Gender = selectedUser.Gender,
+                Address = selectedUser.Address,
+                CityId = selectedUser.CityId,
+                IsActive = selectedUser.IsActive,
+                CreatedAt = selectedUser.CreatedAt
+            };
+
+        editMode = true;
+    }
+
+
+    // PUT
+    private async Task UpdateUser()
+    {
+        await Http.PutAsJsonAsync(
+            $"api/Users/{user.UserId}",
+            user
+        );
+
+        user = new User();
+
+        editMode = false;
+
+        await LoadUsers();
+    }
+
+
+    // DELETE
+    private async Task DeleteUser(int id)
+    {
+        await Http.DeleteAsync(
+            $"api/Users/{id}"
+        );
+
+        await LoadUsers();
+    }
+
+
+    // Clear form
+    private void ClearForm()
+    {
+        user = new User();
+
+        editMode = false;
+    }
+}

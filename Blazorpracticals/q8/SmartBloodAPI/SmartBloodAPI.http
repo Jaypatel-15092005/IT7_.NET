@@ -1,0 +1,6 @@
+@SmartBloodAPI_HostAddress = http://localhost:5118
+
+GET {{SmartBloodAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

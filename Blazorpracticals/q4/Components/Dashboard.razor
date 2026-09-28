@@ -1,0 +1,66 @@
+﻿@page "/dashboard"
+@rendermode InteractiveServer
+@using static q4.Components.EVForm
+
+<h1>Smart EV System</h1>
+
+<p>Register electric vehicles and monitor their charging information.</p>
+
+<hr />
+
+<h2>EV Registration</h2>
+
+<EVForm OnEVSubmitted="AddEV" />
+
+<hr />
+
+<h2>Registered EVs</h2>
+
+@if (EVList.Count == 0)
+{
+    <p>No EV records available.</p>
+}
+else
+{
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Owner Name</th>
+                <th>Vehicle Number</th>
+                <th>EV Model</th>
+                <th>Battery Capacity</th>
+                <th>Charging Station</th>
+                <th>Charging Status</th>
+            </tr>
+        </thead>
+
+        <tbody>
+            @foreach (var ev in EVList)
+            {
+                <tr>
+                    <td>@ev.OwnerName</td>
+                    <td>@ev.VehicleNumber</td>
+                    <td>@ev.EVModel</td>
+                    <td>@ev.BatteryCapacity kWh</td>
+                    <td>@ev.ChargingStation</td>
+                    <td>@ev.ChargingStatus</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+<p>
+    Total EVs: @EVList.Count
+</p>
+
+@code {
+
+    private List<EVData> EVList = new();
+
+    private void AddEV(EVData ev)
+    {
+        EVList.Add(ev);
+    }
+}
+
