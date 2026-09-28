@@ -1,0 +1,30 @@
+﻿@model question2.Models.Item
+
+@{
+    ViewData["Title"] = "Edit";
+}
+
+<h2>Edit Item</h2>
+
+<form asp-action="Edit">
+    <!-- Hidden ID field is required so the controller knows which item to update -->
+    <input type="hidden" asp-for="Id" />
+    <div class="mb-3">
+        <label asp-for="Name" class="form-label"></label>
+        <input asp-for="Name" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Title" class="form-label"></label>
+        <input asp-for="Title" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="Description" class="form-label"></label>
+        <input asp-for="Description" class="form-control" />
+    </div>
+    <div class="mb-3">
+        <label asp-for="price" class="form-label"></label>
+        <input asp-for="price" class="form-control" />
+    </div>
+    <button type="submit" class="btn btn-primary">Update</button>
+    <a asp-action="Index" class="btn btn-secondary">Back to List</a>
+</form>

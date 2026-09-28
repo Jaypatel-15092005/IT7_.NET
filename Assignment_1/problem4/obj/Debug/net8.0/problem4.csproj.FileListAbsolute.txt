@@ -1,0 +1,14 @@
+E:\sem7_41\.Net\Assignment_1\problem4\bin\Debug\net8.0\problem4.exe
+E:\sem7_41\.Net\Assignment_1\problem4\bin\Debug\net8.0\problem4.deps.json
+E:\sem7_41\.Net\Assignment_1\problem4\bin\Debug\net8.0\problem4.runtimeconfig.json
+E:\sem7_41\.Net\Assignment_1\problem4\bin\Debug\net8.0\problem4.dll
+E:\sem7_41\.Net\Assignment_1\problem4\bin\Debug\net8.0\problem4.pdb
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.GeneratedMSBuildEditorConfig.editorconfig
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.AssemblyInfoInputs.cache
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.AssemblyInfo.cs
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.csproj.CoreCompileInputs.cache
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.dll
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\refint\problem4.dll
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.pdb
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\problem4.genruntimeconfig.cache
+E:\sem7_41\.Net\Assignment_1\problem4\obj\Debug\net8.0\ref\problem4.dll

@@ -1,0 +1,41 @@
+﻿@model question3.Models.smartvehicle
+
+@{
+    ViewData["Title"] = "Register Vehicle";
+}
+
+<h2>Register Smart Vehicle</h2>
+
+<form asp-action="Create" class="row g-3">
+    <div class="col-md-4"><label asp-for="Vin" class="form-label"></label><input asp-for="Vin" class="form-control" required /></div>
+    <div class="col-md-4"><label asp-for="Model" class="form-label"></label><input asp-for="Model" class="form-control" required /></div>
+    <div class="col-md-4"><label asp-for="City" class="form-label"></label><input asp-for="City" class="form-control" /></div>
+
+    <div class="col-md-3"><label asp-for="Battery" class="form-label"></label><input asp-for="Battery" type="number" class="form-control" /></div>
+    <div class="col-md-3"><label asp-for="RangeKm" class="form-label"></label><input asp-for="RangeKm" type="number" step="0.1" class="form-control" /></div>
+    <div class="col-md-3"><label asp-for="Odometer" class="form-label"></label><input asp-for="Odometer" type="number" step="0.1" class="form-control" /></div>
+    <div class="col-md-3"><label asp-for="Firmware" class="form-label"></label><input asp-for="Firmware" type="number" step="0.1" class="form-control" /></div>
+
+    <div class="col-md-4"><label asp-for="Autonomy" class="form-label"></label><input asp-for="Autonomy" class="form-control" /></div>
+    <div class="col-md-4"><label asp-for="Status" class="form-label"></label><input asp-for="Status" class="form-control" /></div>
+    <div class="col-md-4"><label asp-for="Manager" class="form-label"></label><input asp-for="Manager" class="form-control" /></div>
+
+    <div class="col-md-6"><label asp-for="ServiceDate" class="form-label"></label><input asp-for="ServiceDate" type="date" class="form-control" /></div>
+    <div class="col-md-6"><label asp-for="Revenue" class="form-label"></label><input asp-for="Revenue" type="number" step="0.01" class="form-control" /></div>
+
+    <div class="col-12">
+        <div class="form-check form-check-inline">
+            <input asp-for="IsCharging" class="form-check-input" />
+            <label asp-for="IsCharging" class="form-check-label">Is Charging</label>
+        </div>
+        <div class="form-check form-check-inline">
+            <input asp-for="NeedUpgrade" class="form-check-input" />
+            <label asp-for="NeedUpgrade" class="form-check-label">Need Hardware Upgrade</label>
+        </div>
+    </div>
+
+    <div class="col-12">
+        <button type="submit" class="btn btn-success">Save</button>
+        <a asp-action="Index" class="btn btn-secondary">Back</a>
+    </div>
+</form>

@@ -1,0 +1,73 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|f:\\sem7_41\\.net\\assignment_1\\question3\\question3\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|solutionrelative:question3\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|f:\\sem7_41\\.net\\assignment_1\\question3\\question3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|solutionrelative:question3\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|f:\\sem7_41\\.net\\assignment_1\\question3\\question3\\models\\smartvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6C9E1D7C-7484-41D5-9494-233366FA5408}|question3\\question3.csproj|solutionrelative:question3\\models\\smartvehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{d78612c7-9962-4b83-95d9-268046dad23a}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Program.cs",
+              "RelativeDocumentMoniker": "question3\\Program.cs",
+              "ToolTip": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Program.cs",
+              "RelativeToolTip": "question3\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T00:03:08.324Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "smartvehicle.cs",
+              "DocumentMoniker": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Models\\smartvehicle.cs",
+              "RelativeDocumentMoniker": "question3\\Models\\smartvehicle.cs",
+              "ToolTip": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Models\\smartvehicle.cs",
+              "RelativeToolTip": "question3\\Models\\smartvehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T00:02:41.146Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "vehicleController.cs",
+              "DocumentMoniker": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Controllers\\vehicleController.cs",
+              "RelativeDocumentMoniker": "question3\\Controllers\\vehicleController.cs",
+              "ToolTip": "F:\\sem7_41\\.Net\\Assignment_1\\question3\\question3\\Controllers\\vehicleController.cs",
+              "RelativeToolTip": "question3\\Controllers\\vehicleController.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAAwCEAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-07-27T00:02:38.692Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
